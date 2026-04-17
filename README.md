@@ -1,3 +1,5 @@
+I believe you need python for that.
+
 Navigate to solver.py in the command prompt
 
 Type in your letters. You will receive all names that fit the input from names.txt
